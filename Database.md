@@ -1,4 +1,4 @@
-# Setting up the database.
+# Description
 
 https://firebase.google.com/docs/firestore/quickstart?authuser=0&hl=en#web-version-9
 
